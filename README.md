@@ -1,4 +1,4 @@
-#  About Me:
+# 👀About Me:
 Hi, I'm a Full-Stack Web Developer passionate about building modern, responsive, and user-friendly web applications.<br><br>I specialize in creating scalable websites and Progressive Web Apps (PWAs) using modern technologies. I enjoy turning creative ideas into functional digital products with clean code and great user experiences.<br><br>I'm constantly learning new technologies, improving my skills, and exploring innovative solutions to real-world problems.<br><br>Currently open to exciting projects, freelance opportunities, and collaborations!
 
 
